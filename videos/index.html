@@ -94,10 +94,10 @@ const VIDS=[
 const A={pagina:"fa-colchoes-reels-dez-2026",sb:"https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes",key:"sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7"};
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 $('grid').innerHTML=VIDS.map(([id,fmt,t,f])=>`<article class="v" id="${id}">
- <video controls playsinline preload="none" poster="v/${id}.jpg" src="v/${id}.mp4" aria-label="${esc(id+' '+t)}"></video>
+ <video controls playsinline preload="none" poster="v/${id}.jpg" src="v/${id}.mp4?r=1812b" aria-label="${esc(id+' '+t)}"></video>
  <div class="ph"><span class="chip${fmt==='Anúncio'?' an':''}">${fmt}</span><span>${id}</span><span class="dur" data-id="${id}"></span></div>
  <h3>${esc(t)}</h3><p class="f">${esc(f)}</p>
- <a class="dl" href="v/${id}.mp4" download="FA_${id}.mp4">Baixar vídeo</a>
+ <a class="dl" href="v/${id}.mp4?r=1812b" download="FA_${id}.mp4">Baixar vídeo</a>
  <div class="ap" data-id="${id}"><button class="op ok" aria-pressed="false">✓ Aprovado</button><button class="op aj" aria-pressed="false">Ajustar</button><span class="sv"></span><textarea hidden placeholder="O que você quer mudar? Se puder, diga o segundo do vídeo." aria-label="Ajuste para ${id}"></textarea></div>
 </article>`).join('');
 document.querySelectorAll('video').forEach(v=>{
